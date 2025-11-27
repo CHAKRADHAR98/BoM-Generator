@@ -1,0 +1,8 @@
+mcp
+ezdxf
+networkx
+scipy
+numpy
+langchain
+langchain-openai
+pydantic

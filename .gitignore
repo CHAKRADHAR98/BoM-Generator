@@ -1,0 +1,7 @@
+venv/
+env/
+.venv/
+pycache/
+*.py[cod]
+*$py.class
+site_plan.dxf
